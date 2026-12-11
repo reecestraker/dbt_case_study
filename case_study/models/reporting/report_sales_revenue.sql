@@ -31,6 +31,8 @@ from
     cte_orders o
     join cte_customers c
         on o.customer_id = c.customer_id
+where
+    o.is_revenue = 1 --filtering to only orders with real revenue
 group by
     c.country_code,
     revenue_month,

@@ -10,7 +10,7 @@ select
     customer_name,
     country_code,
     customer_segment,
-    PRIMARY_SALES_REP_ID,
+    primary_sales_rep_id,
     onboarding_date,
     valid_from,
     --valid_to, --always null on active accounts.
@@ -19,4 +19,4 @@ select
 from
     cte_customers
 where
-    IS_INTERNAL_TEST_ACCOUNT = 0    --remove test accounts here. Chosen to do here instead of staging.
+    is_internal_test_account = 0    --remove test accounts here. Chosen to do here instead of staging.

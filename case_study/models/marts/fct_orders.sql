@@ -26,7 +26,7 @@ select
     --case when c.customer_id is null then 1 else 0 end as has_valid_customer --useful flag maybe, checking for orphaned orders, none as yet though
 from
     cte_orders o
-    left join {{ ref('stg_customers') }} c
+    join {{ ref('stg_customers') }} c
         on o.customer_id = c.customer_id   
 where
     o.order_status <> 'Internal_Test'   --remove test orders.  if ever needed, might need extra marts layer on top, and keep them here
