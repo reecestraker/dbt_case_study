@@ -10,7 +10,7 @@ time filtering and measures via DAX.
 |-------|---------|
 | staging | Clean, typed source models, 1:1 with correct grain |
 | marts | Curated, business-facing models, dims and facts |
-| reporing | Curated, business-facing models, specifically for pbi sitting on top of marts |
+| reporting | Curated, business-facing models, specifically for pbi sitting on top of marts |
 
 ## Key decisions
 - **Revenue grain:** orders (order grain); Also month grain in report_sales_revenue because targets at month grain
