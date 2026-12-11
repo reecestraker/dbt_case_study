@@ -25,14 +25,12 @@ select
     o.sales_channel,
     o.is_revenue,
     --could add tax/discounts/gross too
-    sum(coalesce(o.gross_amount_eur,0)) as gross_revenue_eur,
-    sum(coalesce(o.net_amount_eur,0)) as net_revenue_eur
+    sum(coalesce(o.gross_amount_eur,0)) as gross_amount_eur,    --keeping non revenue amounts for downstream analysis in pbi
+    sum(coalesce(o.net_amount_eur,0)) as net_amount_eur
 from
     cte_orders o
     join cte_customers c
         on o.customer_id = c.customer_id
-where
-    o.is_revenue = 1 --filtering to only orders with real revenue
 group by
     c.country_code,
     revenue_month,
