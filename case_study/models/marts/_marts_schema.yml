@@ -7,3 +7,30 @@ models:
         tests:
           - unique
           - not_null
+      - name: primary_sales_rep_id
+        tests:
+          - not_null
+      - name: customer_name
+        tests:
+          - not_null
+  - name: fct_orders
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_id
+      - name: net_amount_eur
+        tests:
+          - not_null
+      - name: order_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Completed', 'Cancelled', 'Pending_Approval','Invoiced']
