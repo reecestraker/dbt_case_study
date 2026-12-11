@@ -4,9 +4,9 @@ A dbt + Snowflake project built in ~8 hours as a time-boxed case study. The focu
 Note: This repository contains the dbt transformation code only. Raw source data is not included.
 
 ## Quick facts
-    Stack: Snowflake, dbt Core.
-    Architecture: staging → marts (dim_customers, fct_orders) → reporting (report_sales_revenue).
-    Quality: Schema tests (unique, not_null, relationships) and custom singular tests.
+- **Stack:** Snowflake, dbt Core.
+- **Architecture:** staging → marts (dim_customers, fct_orders) → reporting (report_sales_revenue).
+- **Quality:** Schema tests (unique, not_null, relationships) and custom singular tests.
 
 ## Models
 | Layer | Purpose |
