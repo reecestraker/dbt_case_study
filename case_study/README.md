@@ -1,4 +1,4 @@
-# DKV Case Study — dbt Project
+# Case Study — dbt Project
 
 Business logic is defined in dbt (single source of truth); Power BI handles
 time filtering and measures via DAX.
