@@ -1,9 +1,9 @@
-### Case Study — dbt Project
+# Case Study — dbt Project
 A dbt + Snowflake project built in ~8 hours as a time-boxed case study. The focus was on establishing a single source of truth for sales metrics and migrating business logic out of Power BI (DAX) into dbt, ensuring logic is centralized at the warehouse layer.
 
 Note: This repository contains the dbt transformation code only. Raw source data is not included.
 
-## Quick Facts
+## Quick facts
     Stack: Snowflake, dbt Core.
     Architecture: staging → marts (dim_customers, fct_orders) → reporting (report_sales_revenue).
     Quality: Schema tests (unique, not_null, relationships) and custom singular tests.
@@ -23,4 +23,5 @@ Note: This repository contains the dbt transformation code only. Raw source data
 - **Targets:** latest target per region/month
 - **Tests:** enforce that all models use the same definitions.
 
+## Selected model lineage overview
 ![Selected model lineage overview](docs/selected_lineage.png)
